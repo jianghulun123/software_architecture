@@ -1,0 +1,5 @@
+name: "software_architecture"
+title: "Software Architecture Design and Teaching"
+description: "Design, review, and teach software architecture with constraint-first trade-offs, scale estimation, high concurrency, performance, technology selection, and ADR records. Use for 架构设计, 系统设计, 高并发, 性能优化, 技术选型, 微服务拆分, 架构评审, or teaching software architecture chapter by chapter."
+category: "Work and knowledge"
+include_in_prompt: true
